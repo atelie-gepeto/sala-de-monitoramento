@@ -26,8 +26,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 img{display:block;max-width:100%}
 .serif{font-family:Fraunces,Georgia,serif;font-weight:700}
 
-#aviso-demo{flex:none;background:#2A1D10;color:#F6E7C8;font-size:11px;line-height:1.35;padding:6px 14px;text-align:center}
-#aviso-demo strong{color:#FFD27A;letter-spacing:.04em}
+#selo-demo{position:fixed;left:8px;bottom:6px;z-index:8;font:700 9px/1 sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#FFD27A;background:rgba(26,31,28,.78);padding:4px 7px;border-radius:8px;pointer-events:none}
 #tela{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;position:relative}
 #toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:86%;background:#1A1F1C;color:#FAF6EC;
   font-size:13px;padding:10px 16px;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.25);z-index:9;text-align:center}

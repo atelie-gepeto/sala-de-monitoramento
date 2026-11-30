@@ -14,7 +14,7 @@ header h1{margin:0;font-size:14px;letter-spacing:.14em;font-weight:700;text-tran
 .tile img.poster,.tile iframe,.tile .slide{position:absolute;left:0;top:0}
 .tile img.poster{width:100%;height:100%;object-fit:cover;object-position:top}
 .tile iframe{width:1280px;height:800px;border:0;transform-origin:0 0;background:#fff;opacity:0;transition:opacity .4s;pointer-events:none}
-.tile iframe.ready{opacity:1}.tile.live iframe{pointer-events:auto}
+.tile iframe.ready{opacity:1}
 .tile .slide{width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .6s}.tile .slide.on{opacity:1}
 .tag{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;background:linear-gradient(transparent,#000d);display:flex;justify-content:space-between;gap:8px;font-size:11px;z-index:2;pointer-events:none}
 .st{white-space:nowrap}.NO{color:var(--ok)}.EM-TESTE{color:var(--test)}.EM-CONSTRUÇÃO{color:var(--build)}
@@ -91,3 +91,35 @@ header h1{margin:0;font-size:14px;letter-spacing:.14em;font-weight:700;text-tran
 
 @media(min-width:1001px){.tile.cel{grid-row:span 2;aspect-ratio:auto}}
 .wall>.bar{grid-column:1/-1}
+
+/* rodada 3: miniatura passiva, clique em qualquer ponto */
+.tile{cursor:pointer}.tile iframe{pointer-events:none!important}
+.abrir{position:absolute;right:8px;top:8px;z-index:3;font-size:11px;padding:3px 8px;background:#000b;color:#dde3ea;border:1px solid #445;pointer-events:none}
+.tile:hover .abrir,.tile:focus-visible .abrir{background:#fff;color:#000}
+.zb{display:none}
+.bar{display:none}
+/* método em camadas */
+.opsbox{display:grid;grid-template-columns:minmax(0,1fr) 30%;container-type:inline-size;padding:0}
+.metodo{list-style:none;margin:0;padding:14px 8px 40px 14px;display:flex;flex-direction:column;gap:6px;min-width:0;min-height:0;counter-reset:n}
+.band{position:relative;flex:1 1 0;min-height:0;display:grid;grid-template-columns:minmax(8.5em,30%) minmax(0,1fr);align-content:center;column-gap:10px;row-gap:4px;padding:6px 10px;background:#0c2217;border:1px solid #2f7a52;border-left:3px solid #3ddc84}
+.band b{color:#fff;font-size:clamp(11px,1.65cqw,15px);letter-spacing:.04em;text-transform:uppercase;align-self:center}
+.band span{color:#cfeedd;font-size:clamp(11px,1.6cqw,14px);line-height:1.3;align-self:center}
+.band:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);font-size:11px;line-height:1;color:#3ddc84;z-index:2;background:#04110a;padding:0 4px}
+.band .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px 4px;font-style:normal}
+.band .chips i{font-style:normal;font-size:clamp(10px,1.25cqw,12px);line-height:1.2;color:#cfeedd;border:1px solid #2f7a52;padding:1px 5px;background:#04110a;white-space:nowrap}
+.b5{border-left-color:#ffd77a}.b5 b{color:#ffd77a}
+.micro p{font-size:clamp(13px,1.9cqw,17px)}
+.opsbig{container-type:inline-size;height:100%;padding:16px;overflow:auto;background:#04110a}
+.opsbig .metodo{padding:0 0 12px;height:100%;min-height:520px}
+.opsbig .band b{font-size:clamp(13px,1.6cqw,17px)}.opsbig .band span{font-size:clamp(13px,1.5cqw,16px)}.opsbig .chips i{font-size:clamp(12px,1.2cqw,14px)}
+@media(max-width:1000px){.metodo{padding-bottom:40px}}
+@media(max-width:640px){
+ .opsbox{grid-template-columns:1fr;grid-template-rows:auto auto}
+ .metodo{padding:10px 10px 6px}
+ .band{flex:none;grid-template-columns:1fr;padding:6px 10px}.band .chips{display:none}
+ .band b{font-size:12px}.band span{font-size:12px}
+ .micro{padding:8px 12px 40px}
+ .opsbig .metodo{min-height:0;height:auto}.opsbig .band .chips{display:flex}
+}
+.band{min-height:3.4em}.band.b4{flex:1.8 1 auto}
+@media(max-width:640px){.tile.big{min-height:0}.tile.big .opsbox{position:relative;inset:auto}.band,.band.b4{flex:none}}

@@ -1,16 +1,22 @@
 // Conteúdo das telinhas. Textos de ../conteudo/fichas.md (30/11/2026). Estado: NO AR | EM TESTE | EM CONSTRUÇÃO
 window.SITE = {
   titulo: "Ateliê Gepeto · sala de monitoramento",
-  micro: "Esta operação criou ou refez cada projeto desta parede. Cada tela é uma coisa que ela fez, comigo no comando.",
+  micro: "Não são agentes soltos: há um método por trás, com conhecimento, rito e ferramentas. Foi essa operação de marketing e inovação que criou ou refez cada projeto desta parede.",
   operacao: {
-    id: "op", cam: "CAM 01", nome: "Operação de marketing com agentes de IA", estado: "EM USO", tipo: "ops",
+    id: "op", cam: "CAM 01", nome: "Operação de marketing e inovação com agentes de IA", estado: "EM USO", tipo: "ops",
     ficha: {
-      o: "Uma operação de marketing feita de agentes de IA no Claude Code. Cada agente tem uma função, e as regras e o histórico ficam versionados no GitHub.",
-      obj: "Pesquisa e diagnóstico de marca, posicionamento e estratégia, identidade visual, conteúdo, edição de vídeos e imagens com Claude Code, SEO e buscas por IA, sites e aplicações, verificação de fatos e auditoria.",
-      como: "Agentes especializados, mais procedimentos e regras escritos, e quem produz não aprova: outro agente confere, e a decisão final é de André.",
-      num: "Em 30/11/2026: 11 agentes (4 em teste) · 18 skills (procedimentos), parte em teste · mais de 1.100 mudanças registradas no GitHub, desde 18/11/2026.",
-      fez: [], ferr: "Claude Code, GitHub, conectores (Drive, Canva, Figma, busca na web, CapCut)"
+      o: "Uma operação de marketing e inovação feita de agentes de IA no Claude Code. Não é um monte de agentes soltos: há um método por trás, em camadas.",
+      como: "O conhecimento vem de uma biblioteca curada de métodos. O rito diz que quem produz não aprova e que cada decisão fica registrada. As ferramentas são conectadas e checadas antes de entrar. Os agentes especialistas fazem estratégia, direção de arte, pesquisa, SEO, conteúdo, vídeo, sites e aplicações. Os projetos desta parede são a saída.",
+      num: "Hoje são 11 agentes (4 em teste), 18 skills (parte em teste) e mais de 1.100 mudanças registradas no GitHub.",
+      fez: [], ferr: ""
     },
+    camadas: [
+      { k:"Conhecimento", t:"Biblioteca curada de métodos; lição só vira regra na segunda aplicação." },
+      { k:"Rito", t:"Quem produz não aprova; decisões com fala literal; agente novo passa por teste." },
+      { k:"Ferramentas", t:"Conectores e skills checados por risco; segredos fora do código." },
+      { k:"Agentes", t:"Especialistas em estratégia, arte, SEO, conteúdo, vídeo, sites e auditoria.", chips:true },
+      { k:"Saídas", t:"Os projetos desta parede, do site ao aplicativo." }
+    ],
     postos: [
       ["Estratégia de marca", "posicionamento, tom, naming"],
       ["Direção de arte", "identidade, KV, templates"],
@@ -38,8 +44,7 @@ window.SITE = {
     { id:"tam", cam:"CAM 07", nome:"Site da Tamanduá Contabilidade", estado:"NO AR", tipo:"iframe", link:"https://tamanduacontabilidade.com.br", poster:"img/cam-tamandua.jpg",
       ficha:{ o:"Site de escritório de contabilidade para organizações sociais, culturais e ambientais.", obj:"Apresentar os serviços e levar ao WhatsApp.", fez:["Diagnosticou o site e a campanha.","Reescreveu a home e criou o FAQ.","Remontou em código estático, com SEO."], ferr:"Astro, GitHub, Cloudflare" } },
     { id:"bdf", cam:"CAM 08", nome:"Boa da Floresta", estado:"EM TESTE", tipo:"celular", link:"demos/boa-da-floresta/index.html", poster:"img/bdf-1.jpg",
-      ficha:{ o:"App de celular que sugere a identificação de plantas alimentícias não convencionais e cogumelos da Mata Atlântica, com catálogo e foto, para a pessoa conferir.", obj:"Ajudar a reconhecer as espécies. Esta é uma demonstração clicável: dá para mexer no app dentro do celular.", fez:["Tirou o app da plataforma sem código.","Fez 6 correções críticas de segurança, com testes.","Passou por revisão de outro agente."], ferr:"App móvel e web, API, IA da Anthropic (em preparação)",
-        aviso:"Conteúdo gerado por IA, em revisão: as fichas de espécie ainda não foram verificadas por especialista. Não serve como guia de consumo." } },
+      ficha:{ o:"Boa da Floresta aproxima as pessoas das plantas e dos cogumelos da Mata Atlântica, inclusive os comestíveis. O aplicativo reúne um catálogo de espécies, mostra onde elas aparecem e identifica por foto, com IA. Nasceu numa plataforma sem código e foi migrado para código próprio, com testes. Ainda em teste.", obj:"", fez:[], ferr:"" } },
     { id:"part", cam:"CAM 09", nome:"Partícula Café · apresentação de estratégia de marca para o cliente", estado:"ENTREGUE", tipo:"iframe", link:"demos/particula/index.html", posterLabel:"Apresentação de estratégia de marca",
       ficha:{ o:"Versão resumida (casos e caminhos) da apresentação de estratégia de marca entregue ao cliente, sobre marca, espaço e eventos de um café cultural da Zona Norte de São Paulo. Use as setas, o teclado ou deslize para passar os slides.", obj:"Organizar marca e eventos e mostrar os caminhos possíveis, com tudo aberto à correção do cliente.", fez:["Leu o material e a presença pública do café.","Fez diagnóstico e caminhos estratégicos.","Montou a apresentação."], ferr:"Claude Code, agentes de pesquisa" } },
     { id:"painel", cam:"CAM 10", nome:"Painel sob medida para e-commerce", estado:"EM TESTE", tipo:"iframe", link:"demos/painel/index.html", poster:"img/cam-painel.jpg", selo:"demonstração · dados fictícios",
