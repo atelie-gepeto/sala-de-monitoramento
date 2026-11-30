@@ -10,6 +10,24 @@ window.SITE = {
       num: "Hoje são 11 agentes (4 em teste), 18 skills (parte em teste) e mais de 1.100 mudanças registradas no GitHub.",
       fez: [], ferr: ""
     },
+    curtos: ["Estratégia","Direção de arte","Curadoria","Pesquisa","SEO e GEO","Vídeo e imagem","Sites","Aplicações","Campanhas","Auditoria"],
+    ciclo: {
+      titulo: "Um ciclo que se repete, com o mesmo conhecimento em todos os casos",
+      passos: [
+        { k:"Diagnóstico", t:"Estudar a marca por fontes públicas e acervo; perguntar só o que só o cliente sabe." },
+        { k:"Configuração", t:"Escolher, pelas características do negócio, que métodos e módulos servem àquele caso." },
+        { k:"Marca e estratégia", t:"Montar a plataforma da marca: posicionamento, tom de voz e, se couber, identidade visual." },
+        { k:"Produção", t:"Criar as peças: posts, vídeos, sites, aplicações e anúncios, na voz do cliente." },
+        { k:"Medição e aprendizagem", t:"Registrar resultado, custo e lições de cada entrega, para o próximo caso." }
+      ],
+      volta: [
+        { k:"Conhecimento", t:"A biblioteca de métodos alimenta todos os casos; uma lição só vira método na segunda aplicação independente." },
+        { k:"Rito", t:"Quem produz não aprova; as decisões ficam registradas com a fala literal; mudanças passam por ficha." },
+        { k:"Ferramentas", t:"Conectores, skills e recursos checados por risco antes de entrar; agentes novos começam em teste." },
+        { k:"Agentes", t:"Especialistas em estratégia, arte, pesquisa, SEO, conteúdo, vídeo, sites e auditoria, cada um com sua função." }
+      ],
+      fecho: "O que cada projeto ensina volta para a biblioteca, e o próximo projeto já começa sabendo mais."
+    },
     camadas: [
       { k:"Conhecimento", t:"Biblioteca curada de métodos; lição só vira regra na segunda aplicação." },
       { k:"Rito", t:"Quem produz não aprova; decisões com fala literal; agente novo passa por teste." },
