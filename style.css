@@ -166,3 +166,7 @@ header h1{margin:0;font-size:14px;letter-spacing:.14em;font-weight:700;text-tran
 @container (max-width:760px){.oph{grid-template-columns:1fr}.camadas li{grid-template-columns:1fr}.opgraph{max-width:520px;margin:0 auto}}
 .opgraph{min-width:0}.opgraph svg{width:100%;height:auto;display:block}
 .opgraph{width:100%}
+
+/* rótulo em duas linhas: nome inteiro em cima, estado e abrir embaixo */
+.tag{flex-direction:column;align-items:flex-start;gap:3px}
+.tag span:first-child{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
