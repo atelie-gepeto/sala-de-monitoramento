@@ -470,4 +470,13 @@
   try { t = localStorage.getItem("demo-painel-tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { /* padrão claro */ }
   setTheme(t);
   render();
+
+  // Vitrine: a roda do mouse passa as telas quando a página não tem mais o que rolar
+  (function(){ const ordem=Object.keys(ROUTES); let t=0;
+    window.addEventListener("wheel",(e)=>{ const now=Date.now(); if(now-t<700) return;
+      const el=document.scrollingElement; const fim=el.scrollTop+innerHeight>=el.scrollHeight-2; const ini=el.scrollTop<=0;
+      const i=ordem.indexOf(route());
+      if(e.deltaY>8&&fim&&i<ordem.length-1){t=now;location.hash="#/"+ordem[i+1];}
+      else if(e.deltaY<-8&&ini&&i>0){t=now;location.hash="#/"+ordem[i-1];}
+    },{passive:true}); })();
 })();

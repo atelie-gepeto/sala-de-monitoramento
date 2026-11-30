@@ -170,3 +170,6 @@ header h1{margin:0;font-size:14px;letter-spacing:.14em;font-weight:700;text-tran
 /* rótulo em duas linhas: nome inteiro em cima, estado e abrir embaixo */
 .tag{flex-direction:column;align-items:flex-start;gap:3px}
 .tag span:first-child{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.25}
+
+/* operação também acende a moldura no hover */
+.tile.big:hover,.tile.big:focus-within{border-color:var(--ok)}
