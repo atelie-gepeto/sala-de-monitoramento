@@ -88,3 +88,6 @@ header h1{margin:0;font-size:14px;letter-spacing:.14em;font-weight:700;text-tran
 #stage .phone iframe{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0}
 .celzoom{flex-wrap:wrap;justify-content:center;align-content:center}
 .celzoom .txt{flex:1 1 240px;min-width:240px}
+
+@media(min-width:1001px){.tile.cel{grid-row:span 2;aspect-ratio:auto}}
+.wall>.bar{grid-column:1/-1}
