@@ -266,8 +266,8 @@ window.ESPECIES=[
 "tipo": "planta",
 "ed": "caution",
 "selo": [],
-"img": null,
-"cred": null,
+"img": "img/e05.jpg",
+"cred": "Autor não informado no Commons (J-Luc presumido) · CC BY-SA 3.0 · Wikipedia (PT) · Capucines_rouge_et_jaunes.jpg",
 "ia": false,
 "c": {
 "selo_detalhe": [],

@@ -35,7 +35,7 @@ function mk(p){
 todos.forEach(p=>{const t=mk(p);wall.appendChild(t);tiles.push([p,t])});
 const bar=document.createElement('div');bar.className='bar';
 const cnt=e=>D.projetos.filter(p=>p.estado===e).length;
-bar.innerHTML=`<span><b>${D.projetos.length}</b> câmeras</span><span class="NO">● ${cnt('NO AR')} no ar</span><span class="EM-TESTE">● ${cnt('EM TESTE')} em teste</span><span class="ENTREGUE">● ${cnt('ENTREGUE')} entregue</span>${cnt('EM CONSTRUÇÃO')?`<span class="EM-CONSTRUÇÃO">● ${cnt('EM CONSTRUÇÃO')} em construção</span>`:''}<span>passe o mouse para rolar · “ampliar” abre a ficha</span>`;
+bar.innerHTML=`<span><b>${document.querySelectorAll('.tile').length}</b> câmeras</span><span class="NO">● ${cnt('NO AR')} no ar</span><span class="EM-TESTE">● ${cnt('EM TESTE')} em teste</span><span class="ENTREGUE">● ${cnt('ENTREGUE')} entregue</span>${cnt('EM CONSTRUÇÃO')?`<span class="EM-CONSTRUÇÃO">● ${cnt('EM CONSTRUÇÃO')} em construção</span>`:''}<span>passe o mouse para rolar · “ampliar” abre a ficha</span>`;
 wall.appendChild(bar);
 
 // escala dos iframes + carga sob demanda
